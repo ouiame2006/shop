@@ -1,0 +1,128 @@
+/* ── Pink Theme Variables ── */
+:root {
+  --pink-50:  #fdf2f8;
+  --pink-100: #fce7f3;
+  --pink-200: #fbcfe8;
+  --pink-300: #f9a8d4;
+  --pink-400: #f472b6;
+  --pink-500: #ec4899;
+  --pink-600: #db2777;
+  --pink-700: #be185d;
+  --pink-800: #9d174d;
+  --pink-900: #831843;
+}
+
+/* ── Base ── */
+body {
+  background-color: #fdf2f8;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ── Cards ── */
+.card {
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 4px 6px rgba(236, 72, 153, 0.07);
+  transition: transform 0.2s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* ── Navbar ── */
+.navbar {
+  background-color: white !important;
+  box-shadow: 0 2px 8px rgba(236, 72, 153, 0.1);
+}
+
+/* ── Override Bootstrap primary → pink ── */
+.btn-primary {
+  background-color: var(--pink-500) !important;
+  border-color: var(--pink-500) !important;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 600;
+  color: #fff !important;
+}
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+  background-color: var(--pink-600) !important;
+  border-color: var(--pink-600) !important;
+}
+.btn-primary:disabled {
+  background-color: var(--pink-300) !important;
+  border-color: var(--pink-300) !important;
+}
+
+.btn-outline-primary {
+  color: var(--pink-500) !important;
+  border-color: var(--pink-500) !important;
+  background: transparent !important;
+}
+.btn-outline-primary:hover {
+  background-color: var(--pink-500) !important;
+  color: #fff !important;
+}
+
+.text-primary {
+  color: var(--pink-500) !important;
+}
+
+.bg-primary {
+  background-color: var(--pink-500) !important;
+}
+
+.bg-primary-subtle {
+  background-color: var(--pink-100) !important;
+}
+
+.border-primary {
+  border-color: var(--pink-500) !important;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--pink-400);
+  box-shadow: 0 0 0 0.2rem rgba(236, 72, 153, 0.2);
+}
+
+/* ── Links ── */
+a.text-primary,
+.nav-link.text-primary {
+  color: var(--pink-500) !important;
+}
+
+/* ── Navbar brand ── */
+.navbar-brand {
+  color: var(--pink-600) !important;
+}
+
+/* ── Product card image zoom ── */
+.product-card img {
+  transition: transform 0.5s ease;
+}
+.product-card:hover img {
+  transform: scale(1.08);
+}
+
+/* ── Badges ── */
+.bg-indigo-100 {
+  background-color: var(--pink-100) !important;
+}
+.text-indigo-700 {
+  color: var(--pink-700) !important;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--pink-50); }
+::-webkit-scrollbar-thumb { background: var(--pink-300); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--pink-500); }
+
+/* ── Responsive ── */
+@media (min-width: 1400px) {
+  .container { max-width: 1320px; }
+}
+
+.rounded-4 { border-radius: 1rem !important; }
